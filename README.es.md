@@ -53,10 +53,11 @@ Paquete: [runit-term en npm](https://www.npmjs.com/package/runit-term)
 
 ### Instalación manual
 
-Descarga el archivo `runit_1.0.0-beta.5.tar.gz` y extráelo:
+Descarga y extrae el código fuente:
 
 ```sh
-tar -xzf runit_1.0.0-beta.5.tar.gz && cd runit
+mkdir -p runit && tar -xzf runit_1.0.0-beta.5.tar.gz -C runit --strip-components=1
+cd runit
 ./install.sh
 ```
 
