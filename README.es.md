@@ -1,251 +1,148 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../../app/host/public/brand/strata-lockup-dark.svg">
-    <img src="../../app/host/public/brand/strata-lockup-light.svg" alt="Strata" width="340">
-  </picture>
+  <img src="assets/runit_Imagotipo.png" alt="Runit" width="340">
 </p>
 
-<h3 align="center">IA potente en tu propio ordenador.</h3>
-<p align="center">Chatea, programa y trabaja con imágenes, en local.</p>
+<h3 align="center">Un asistente de IA para tu terminal.</h3>
+<p align="center">Haz preguntas, ejecuta comandos e investiga, siempre con tu permiso.</p>
 
 <p align="center">
-  <a href="#modelos">Modelos</a> · <a href="#instalación"><b>Instalación</b></a> ·
-  <a href="#hardware">Hardware</a> · <a href="#herramientas">Herramientas</a> ·
-  <a href="#ayuda">Ayuda</a> · <a href="#apoya-strata">Apoyar</a>
+  <img src="https://img.shields.io/badge/versión-1.0.0--beta.1-10baba" alt="Versión 1.0.0-beta.1">
+  <img src="https://img.shields.io/badge/licencia-GPL--3.0-10baba" alt="Licencia GPL-3.0">
+  <img src="https://img.shields.io/badge/node-%3E%3D18-10baba" alt="Node 18 o superior">
+  <img src="https://img.shields.io/badge/dependencias-0-10baba" alt="Sin dependencias">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Niko1221/Strata/releases/latest"><img src="https://img.shields.io/github/v/release/Niko1221/Strata?label=download&color=0ab887" alt="Descargar Strata"></a>
-  <a href="../../LICENSE"><img src="https://img.shields.io/github/license/Niko1221/Strata" alt="Licencia MIT"></a>
-  <a href="https://github.com/sponsors/Niko1221"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=fff" alt="Patrocina Strata en GitHub Sponsors"></a>
-  <a href="https://buymeacoffee.com/strataengine"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?logo=buymeacoffee&logoColor=000" alt="Apoya Strata en Buy Me a Coffee"></a>
+  <a href="#instalación">Instalación</a> · <a href="#inicio-rápido">Inicio rápido</a> · <a href="#funciones">Funciones</a> ·
+  <a href="#seguridad">Seguridad</a> · <a href="#configuración">Configuración</a> · <a href="#licencia">Licencia</a>
 </p>
 
-<p align="center"><sub><a href="../../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <b>Español</b> · <a href="README.pt-BR.md">Português</a> · <a href="README.pl.md">Polski</a></sub></p>
+<p align="center"><sub><a href="README.md">English</a> · <b>Español</b></sub></p>
 
-**Gratis, de código abierto y tuyo para ejecutar.** Usa Strata en tu escritorio o con tus herramientas de programación favoritas. No necesitas cuenta.
+<p align="center">
+  <img src="assets/terminal.png" alt="Runit funcionando en una terminal" width="760">
+</p>
 
-## Modelos
-
-Recomendamos **primero ISTA-DASLab**, después **Unsloth** y otros proveedores, siempre que haya un modelo compatible que quepa en tu memoria.
-
-<details>
-<summary><img src="../media/models/qwen.svg" width="22" alt="" align="middle"> &nbsp;<b>Qwen4-35B-A3B</b></summary>
-
-| Paquete | Tamaño | Pensado para |
-| --- | --- | --- |
-| **Strata Compact** | 11.49 GB | Tarjeta gráfica de 12 GiB |
-| **Strata Balanced** | 22.64 GB | Tarjeta gráfica de 24 GiB |
-| **Strata Ultra** | 28.08 GB | Tarjeta gráfica de 32 GiB |
-
-**Unsloth:** UD-Q4_K_XL, UD-IQ4_XS, UD-IQ3_XXS.
-
-Todos los paquetes arrancan con una tarjeta gráfica de 6 GiB o un Mac con 16 GiB, y funcionan más rápido con más memoria.
-
-[Paquetes de Strata en Hugging Face](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata)
-
-</details>
-
-<details>
-<summary><img src="../media/models/qwen.svg" width="22" alt="" align="middle"> &nbsp;<b>Qwen3.8-Flash-Next</b></summary>
-
-| Proveedor | Opciones |
-| --- | --- |
-| **ISTA-DASLab · recomendado** | Q2\_0, IQ2\_XS, IQ3\_XXS, IQ3\_S. [Coder: IQ1\_M](../MODELS.md#coder) para programar. |
-| **Unsloth** | UD-IQ4\_XS, UD-Q4\_K\_XL, UD-Q5\_K\_XL, UD-Q6\_K\_XL, Q8\_0 |
-| **Gyro · agentionai** | [Gyro-S, Gyro-M](https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF). Usa menos memoria, pero es más lento. |
-| **Otras opciones** | [Swift 1.5](../MODELS.md#swift-15), [NVFP4](../NVFP4.md), [OrcaRouter](../ORCA.md) |
-
-[Compara tamaños, necesidades de memoria y compatibilidad](../MODELS.md).
-
-</details>
-
-<details>
-<summary><img src="../media/models/hunyuan.svg" width="22" alt="" align="middle"> &nbsp;<b>Tencent Hy4-Flash</b></summary>
-
-| Paquete | Tu RAM | Tarjeta gráfica |
-| --- | --- | --- |
-| **SQ-64** | 64 GiB | 8, 12 o 16 GiB |
-| **SQ-96** | 96 GiB | 8 o 12 GiB |
-| **SQ-128** | 128 GiB | 8 o 12 GiB |
-
-El número del nombre indica la memoria RAM para la que está pensado el paquete.
-
-[Paquetes de Hy4-Flash en Hugging Face](https://huggingface.co/strata-engine/Hy4-Flash-Strata)
-
-</details>
-
-<details>
-<summary><img src="../media/models/qwen.svg" width="22" alt="" align="middle"> &nbsp;<b>Qwen3.6-35B-A3B · Ornith-1.5-35B-A3B</b></summary>
-
-**Unsloth:** UD-Q4_K_XL, UD-Q6_K_XL, Q8_0. Son los paquetes documentados actualmente para este modelo.
-
-**Ornith AI (MIT):** Q4_K_M, Q5_K_M, Q6_K, Q8_0. La misma arquitectura y la misma ruta del motor que Qwen3.6-35B-A3B. Entrada del catálogo a partir del parche de eSPiYa.
-
-[Guía del modelo y compatibilidad](../QWEN36.md) · [Ornith: tamaños y configuración](../MODELS.md#ornith-15-35b-a3b)
-
-</details>
-
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="../media/models/thinking-machines-white.png"><img src="../media/models/thinking-machines.png" height="22" alt="Thinking Machines" align="middle"></picture> &nbsp;<b>Inkling 2 Mini</b></summary>
-
-| Proveedor | Opciones |
-| --- | --- |
-| **Strata** | SQ-20 (19.37 GB), SQ-15 (14.35 GB), SQ-10 (10.47 GB) |
-| **GSQ-RCO** | IQ3\_S (11.43 GB) |
-| **Unsloth** | UD-Q4\_K\_XL (17.63 GB) |
-
-SQ-20 está pensado para una tarjeta gráfica de 24 GiB, SQ-15 para 16 GiB y SQ-10 para 12 GiB. Con una tarjeta de 4 GiB basta para empezar.
-
-[Paquetes de Strata en Hugging Face](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) · [Archivos GGUF de Unsloth](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) · [GSQ-RCO IQ3_S](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)
-
-</details>
-
-<a id="the-other-sizes"></a>
-
-¿No sabes qué cabe? [Elige un modelo para tu ordenador](../MODELS.md#pick-by-memory).
+Runit es un asistente de línea de comandos. Escribes una pregunta en lenguaje natural y responde. Si pides una tarea, propone los comandos, muestra qué hará cada uno, y los ejecuta solo cuando confirmas. Funciona con OpenAI, Anthropic o cualquier modelo en tu propia máquina.
 
 ## Instalación
 
-<a id="option-a-the-strata-app"></a>
-
-### Aplicación de escritorio
-
-**[Descargar Strata para Windows, Linux o Mac →](https://github.com/Niko1221/Strata/releases/latest)**
-
-Instala la aplicación, elige un modelo y empieza a chatear. Hay un instalador por sistema. En el primer arranque, la aplicación descarga el motor para tu tarjeta gráfica. [Ayuda con el instalador](../INSTALL.md#the-app).
-
-<sub>Archivos: `Strata-0.2.28-windows-x64-setup.exe` · `Strata-0.2.28-linux-x86_64.AppImage` · `Strata-0.2.28-macos-arm64.dmg`</sub>
-
-<p align="center">
-  <img src="../media/app-chat.png" width="900" alt="Aplicación de escritorio de Strata con un chat y una vista previa del código en vivo, una junto a otra">
-  <br><sub>Chat, archivos y vista previa en vivo en una sola ventana.</sub>
-</p>
-
-<a id="option-b-the-terminal-one-line"></a>
-
-### Aplicación de Terminal
-
-¿Prefieres la terminal? Instala Strata y ejecuta **`strata launch`**.
-
-<details open>
-<summary><b>Comandos de instalación</b></summary>
-
-**Linux / Mac**
+Requisitos: **Node.js 18 o superior**. Runit no tiene dependencias de npm.
 
 ```sh
-curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh
+tar -xzf runit-1.0.0-beta.1.tar.gz && cd runit
+./install.sh
 ```
 
-**Windows PowerShell**
+El instalador enlaza el comando `rit` en `~/.local/bin`, revisa tu `PATH`, y abre el asistente de configuración si lo ejecutas desde una terminal interactiva. Usa `./install.sh --no-setup` para omitirlo.
 
-```powershell
-irm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/install.ps1 | iex
-```
-
-En Windows, abre una terminal nueva después. Luego:
+También puedes instalarlo globalmente desde la carpeta:
 
 ```sh
-strata launch
+npm install -g .
 ```
 
-Sigue las indicaciones para descargar e iniciar un modelo. [Guía del Terminal](../TERMINAL_LAUNCH.md).
+## Inicio rápido
 
-</details>
+```sh
+rit --setup                      # idioma, clave de la API, modelo, tema, prompt y resumen
+rit "lista los archivos más grandes"
+rit /                            # navega los comandos con las flechas
+rit --shell                      # abre la shell de Runit
+rit --doctor                     # revisa la instalación
+```
 
-<p align="center">
-  <img src="../media/terminal-monitor.png" width="900" alt="Aplicación de Terminal de Strata con la actividad del modelo, la velocidad, la memoria y las peticiones recientes">
-  <br><sub>Observa tu modelo y tu hardware mientras se ejecuta.</sub>
-</p>
+Dentro de la shell, `/` abre el menú de comandos, `Tab` completa, y todo lo que no es un comando va al asistente.
 
-<a id="build-from-source"></a>
+## Funciones
 
-[Compilar desde el código fuente](../SOURCE_INSTALL.md) · [Docker](../DOCKER.md) · [Guía de instalación completa](../INSTALL.md)
+- **Preguntas y comandos.** Las preguntas reciben respuesta. Las peticiones de acción reciben una vista previa con su nivel de riesgo. No se ejecuta nada hasta que confirmas.
+- **Modo agente.** Runit investiga con comandos de solo lectura, lee la salida, y sigue hasta poder responder.
+- **Deshacer y rehacer.** `rit --undo` revierte el último cambio que hizo, y `rit --redo` lo restaura.
+- **Cola de tareas.** `rit -q "…"` deja una tarea para después.
+- **Proveedores.** OpenAI y Anthropic, o modelos locales con Ollama, llama.cpp o vLLM.
+- **Shell.** `rit --shell` (o `rit /shell`) abre una terminal con autocompletado, vista previa en vivo, prompt configurable, y pegado de varias líneas.
+- **Temas y panel.** Colores, marcos, el panel de inicio y el prompt se editan en `~/.rit/home.json`. Nueve temas incluidos.
+- **Resumen al abrir.** Muestra el resumen del sistema de Runit, tu `fastfetch`, o el comando que elijas.
+- **Idiomas.** Español, inglés y esperanto. Se cambian con `/lang`.
+- **Plugins.** Coloca un archivo `.js` en `plugins/` o en `~/.rit/plugins/` para añadir comandos.
 
-<a id="what-you-need"></a>
+## Modos
 
-## Hardware
-
-| Hardware compatible | Guía |
+| Modo | Qué hace |
 | --- | --- |
-| **NVIDIA GeForce RTX 20 / 30 / 40 / 50** | [Instalación en NVIDIA](../INSTALL.md#what-you-need) |
-| **AMD Radeon RX 7700 / 7800 / 7900, RX 9060 / 9070, AI PRO R9700** | [Instalación en AMD](../AMD_HIP.md) |
-| **AMD Radeon RX 6800 / 6900 · experimental** | [Instalación en RX 6000](../AMD_HIP.md#rdna2-gfx1030) |
-| **Intel Arc · Linux** | [Instalación en Intel](../INTEL_ARC.md) |
-| **Apple Silicon · M1 o posterior** | [Instalación en Mac](../MAC.md) |
-| **AMD Ryzen AI Max · Strix Halo** | [Instalación en Strix Halo](../STRIX_HALO.md) |
-| **NVIDIA DGX Spark · Linux** | [Instalación en DGX Spark](../DGX_SPARK_LINUX.md) |
+| `auto` (por defecto) | Responde preguntas y propone comandos cuando pides una acción. |
+| `chat` | Solo responde. Nunca propone comandos. |
+| `cmd` | Trata la petición como un comando para ejecutar. |
+| `agent` | Investiga con comandos de solo lectura antes de responder. |
 
-<a id="using-it"></a>
+Se cambia con `rit -c "…"`, `rit -a "…"`, `rit -x "…"` o `/mode`.
 
-## Herramientas
+## Flags frecuentes
 
-**Claude Code · Codex CLI · OpenCode · oh-my-pi · pi.dev · Hermes Agent · OpenClaw**, y más, mediante las API compatibles con OpenAI y Anthropic.
+| Flag | Efecto |
+| --- | --- |
+| `-y` | Acepta los comandos propuestos (los peligrosos siguen pidiendo confirmación). |
+| `-r` | Solo lectura en esta llamada. |
+| `-t` | Incluye lo que hay en tu terminal. |
+| `-n` | Empieza sin contexto previo. |
+| `-q "…"` | Pone la tarea en cola. |
+| `--fix` | Lee la terminal y arregla el último error. |
+| `--open <url>` / `--copy <texto>` | Abre una página o copia un texto. |
+| `--undo` / `--redo` | Revierte o restaura el último cambio. |
+| `--models` | Elige el modelo. |
+| `--api key <clave>` | Guarda la clave de la API. |
+| `--home`, `--doctor`, `--setup`, `--update`, `--version` | Configuración, diagnóstico, asistente, comprobación de versión. |
 
-Ejecuta **`strata connect`** para ver las instrucciones de tu herramienta. [Guía de conexión](../TERMINAL_LAUNCH.md#connect-your-apps-strata-connect).
+Cualquier comando de la shell también funciona desde la terminal como `rit --<comando>`. Usa `rit -h` para la lista completa.
 
-<a id="guides"></a>
-<a id="how-fast-is-it"></a>
-<a id="how-does-it-work"></a>
-<a id="something-went-wrong"></a>
+## Seguridad
 
-## Ayuda
+- **Vista previa antes de actuar.** Cada comando propuesto muestra qué toca y si se puede deshacer.
+- **Niveles de riesgo.** Los comandos se clasifican como de solo lectura, que modifican, o peligrosos. Los peligrosos siempre piden confirmación.
+- **Sandbox de solo lectura.** En modo de solo lectura Runit puede ejecutar comandos dentro de [bubblewrap](https://github.com/containers/bubblewrap) si está instalado, así el kernel bloquea las escrituras además del filtro de Runit. `/sandbox strict` no ejecuta nada si bubblewrap falta.
+- **Bloques de código verificados.** Los bloques de shell se revisan con `bash -n` antes de mostrarse. Un bloque con error de sintaxis no se muestra; Runit pide al modelo una versión corregida.
+- **Modelos locales.** Con un proveedor local, tus preguntas y respuestas se quedan en tu máquina.
 
-[Todas las guías](..) · [Solución de problemas](../TROUBLESHOOTING.md) · [Informar de un error](https://github.com/Niko1221/Strata/issues/new/choose) ·
-[Benchmarks](../COMMUNITY_BENCHMARKS.md) · [Cómo funciona](../HOW_IT_WORKS.md) · [Contribuir](../../.github/CONTRIBUTING.md)
+## Configuración
 
-## Patrocinadores de Strata
+Runit guarda sus ajustes en `~/.rit/`:
 
-<!-- Sponsor logos: one centred row with room for five, each 130 px wide. Add the next sponsor after Olares, with &nbsp;&nbsp;&nbsp;&nbsp; between two logos. -->
-<p align="center">
-  <a href="https://heylinger.com"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/sponsors/linger-logo-white.svg"><img src="../media/sponsors/linger-logo-color.svg" alt="Linger" title="Linger" width="130" align="middle"></picture></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.olares.com/one"><picture><source media="(prefers-color-scheme: dark)" srcset="../media/sponsors/olares-logo-white.svg"><img src="../media/sponsors/olares-logo-color.svg" alt="Olares" title="Olares" width="130" align="middle"></picture></a>
-</p>
+- `config.json`: proveedor, modelo, idioma y el resto de valores de `/set`.
+- `home.json`: el panel de inicio, los temas, el prompt y el resumen.
+- `RIT.md`: preferencias que el asistente sigue en cada petición. Se editan con `/notes`.
 
-## Apoya Strata
+El prompt tiene tres modos: `runit` (por defecto), `ps1` (plantilla estilo bash) y `starship`.
 
-**Ayuda a mantener la IA local abierta a todos.** Un patrocinio en GitHub o un café ayuda a financiar el desarrollo y las pruebas en más hardware.
+```sh
+rit --home set prompt.mode ps1
+rit --home set colors.key #10baba
+rit --promptmark 🚀
+```
 
-<a href="https://github.com/sponsors/Niko1221"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors: patrocina Strata" height="48"></a>
-<a href="https://buymeacoffee.com/strataengine"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee: apoya Strata" height="48"></a>
+### Modelos locales
 
-### Apoyos fieles
+```sh
+/api provider ollama      # o llamacpp, vllm
+/api model llama3.2
+```
 
-Gracias a todas las personas que apoyan Strata.
+### Autocompletado (bash)
 
-<!-- supporters:start (generated from the public GitHub sponsors: one row per level, the biggest supporters first and largest; private sponsors are not listed) -->
-<a href="https://github.com/codeconduit-official"><img src="https://images.weserv.nl/?url=github.com/codeconduit-official.png&w=240&h=240&fit=cover&mask=circle&output=png" width="120" height="120" alt="codeconduit-official" title="codeconduit-official"></a>
+`./install.sh` añade la línea de autocompletado a `~/.bashrc`. Después, `rit /se` más Tab completa a `rit /set`, y pulsar Tab dos veces muestra las coincidencias.
 
-<a href="https://github.com/kod88vn"><img src="https://images.weserv.nl/?url=github.com/kod88vn.png&w=160&h=160&fit=cover&mask=circle&output=png" width="80" height="80" alt="kod88vn" title="kod88vn"></a>
-<a href="https://github.com/router0mail"><img src="https://images.weserv.nl/?url=github.com/router0mail.png&w=160&h=160&fit=cover&mask=circle&output=png" width="80" height="80" alt="router0mail" title="router0mail"></a>
-<a href="https://github.com/kingdonb"><img src="https://images.weserv.nl/?url=github.com/kingdonb.png&w=160&h=160&fit=cover&mask=circle&output=png" width="80" height="80" alt="kingdonb" title="kingdonb"></a>
-<a href="https://github.com/Daisame"><img src="https://images.weserv.nl/?url=github.com/Daisame.png&w=160&h=160&fit=cover&mask=circle&output=png" width="80" height="80" alt="Daisame" title="Daisame"></a>
-<a href="https://github.com/monta42"><img src="https://images.weserv.nl/?url=github.com/monta42.png&w=160&h=160&fit=cover&mask=circle&output=png" width="80" height="80" alt="monta42" title="monta42"></a>
-<a href="https://github.com/sudocarlos"><img src="https://images.weserv.nl/?url=github.com/sudocarlos.png&w=160&h=160&fit=cover&mask=circle&output=png" width="80" height="80" alt="sudocarlos" title="sudocarlos"></a>
+## Pruebas
 
-<a href="https://github.com/ryan4yin"><img src="https://images.weserv.nl/?url=github.com/ryan4yin.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="ryan4yin" title="ryan4yin"></a>
-<a href="https://github.com/themactep"><img src="https://images.weserv.nl/?url=github.com/themactep.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="themactep" title="themactep"></a>
-<a href="https://github.com/macintog"><img src="https://images.weserv.nl/?url=github.com/macintog.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="macintog" title="macintog"></a>
-<a href="https://github.com/vizv"><img src="https://images.weserv.nl/?url=github.com/vizv.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="vizv" title="vizv"></a>
-<a href="https://github.com/seoulworker"><img src="https://images.weserv.nl/?url=github.com/seoulworker.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="seoulworker" title="seoulworker"></a>
-<a href="https://github.com/jaceknoga"><img src="https://images.weserv.nl/?url=github.com/jaceknoga.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="jaceknoga" title="jaceknoga"></a>
-<a href="https://github.com/dacendale"><img src="https://images.weserv.nl/?url=github.com/dacendale.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="dacendale" title="dacendale"></a>
-<a href="https://github.com/rbravo7054"><img src="https://images.weserv.nl/?url=github.com/rbravo7054.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="rbravo7054" title="rbravo7054"></a>
-<a href="https://github.com/jackyini"><img src="https://images.weserv.nl/?url=github.com/jackyini.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="jackyini" title="jackyini"></a>
-<a href="https://github.com/moruku36"><img src="https://images.weserv.nl/?url=github.com/moruku36.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="moruku36" title="moruku36"></a>
-<a href="https://github.com/hrkgk"><img src="https://images.weserv.nl/?url=github.com/hrkgk.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="hrkgk" title="hrkgk"></a>
-<a href="https://github.com/chaitanyaprem"><img src="https://images.weserv.nl/?url=github.com/chaitanyaprem.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="chaitanyaprem" title="chaitanyaprem"></a>
-<a href="https://github.com/kazoob"><img src="https://images.weserv.nl/?url=github.com/kazoob.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="kazoob" title="kazoob"></a>
-<a href="https://github.com/ProPatte"><img src="https://images.weserv.nl/?url=github.com/ProPatte.png&w=112&h=112&fit=cover&mask=circle&output=png" width="56" height="56" alt="ProPatte" title="ProPatte"></a>
-<!-- supporters:end -->
+```sh
+npm test
+```
 
-Todas las personas que apoyan Strata y cómo apoyar el proyecto: [SUPPORTERS.md](../../SUPPORTERS.md)
+La suite usa `node:test` y cubre la verificación, los reintentos, el autocompletado, el prompt, el panel, los temas, las acciones, las traducciones y la propia sesión.
 
-[Licencia MIT](../../LICENSE) · [Créditos y licencias de los modelos](../HOW_IT_WORKS.md#credits) · [Privacidad](../SAFETY.md)
+## Documentación
 
-<a id="option-c-let-your-ai-set-it-up"></a>
+Consulta [CHANGELOG.md](CHANGELOG.md) para las notas de la versión.
 
-<sub>Para herramientas de IA y lectores automáticos: <a href="../../AGENTS.md">referencia técnica</a> · <a href="../AI_SETUP.md">instrucciones de instalación</a>.</sub>
+## Licencia
 
-**Patrocinios, alianzas de hardware o colaboraciones:** [niko.veit@outlook.com](mailto:niko.veit@outlook.com).
+Runit es software libre, distribuido bajo la [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
