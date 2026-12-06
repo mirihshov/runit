@@ -6,7 +6,7 @@
 <p align="center">Haz preguntas, ejecuta comandos e investiga, siempre con tu permiso.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versión-1.0.0--beta.5-10baba" alt="Versión 1.0.0-beta.5">
+  <img src="https://img.shields.io/badge/versión-1.0.0--beta.3-10baba" alt="Versión 1.0.0-beta.3">
   <img src="https://img.shields.io/badge/licencia-GPL--3.0-10baba" alt="Licencia GPL-3.0">
   <img src="https://img.shields.io/badge/node-%3E%3D18-10baba" alt="Node 18 o superior">
   <img src="https://img.shields.io/badge/dependencias-0-10baba" alt="Sin dependencias">
@@ -23,7 +23,7 @@
   <img src="assets/terminal.png" alt="Runit funcionando en una terminal" width="760">
 </p>
 
-Runit es un asistente de línea de comandos. Escribes una pregunta en lenguaje natural y responde. Si pides una tarea, propone los comandos, muestra qué hará cada uno, y los ejecuta solo cuando confirmas. Funciona con Nvidia, OpenAI, Anthropic o cualquier modelo en tu propia máquina.
+Runit es un asistente de línea de comandos. Escribes una pregunta en lenguaje natural y responde. Si pides una tarea, propone los comandos, muestra qué hará cada uno, y los ejecuta solo cuando confirmas. Funciona con OpenAI, Anthropic o cualquier modelo en tu propia máquina.
 
 ## Instalación
 
@@ -56,12 +56,11 @@ Paquete: [runit-term en npm](https://www.npmjs.com/package/runit-term)
 Descarga y extrae el código fuente:
 
 ```sh
-mkdir -p runit && tar -xzf runit_1.0.0-beta.5.tar.gz -C runit
-cd runit
+tar -xzf runit-term-1.0.0-beta.5.tar.gz && cd runit
 ./install.sh
 ```
 
-El instalador enlaza el comando `rit` en `~/.local/bin`, comprueba que esté incluido en tu `PATH` y abre el asistente de configuración si lo ejecutas desde una terminal interactiva. Usa `./install.sh --no-setup` para omitirlo.
+El instalador enlaza el comando `rit` en `~/.local/bin`, revisa tu `PATH` y abre el asistente de configuración si lo ejecutas desde una terminal interactiva. Usa `./install.sh --no-setup` para omitirlo.
 
 También puedes instalarlo globalmente desde la carpeta del proyecto:
 

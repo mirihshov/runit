@@ -1,6 +1,5 @@
-
 {
-  "name": "runit",
+  "name": "runit-term",
   "version": "1.0.0-beta.5",
   "description": "Runit: asistente de IA para la terminal, sin dependencias",
   "keywords": [
@@ -13,15 +12,6 @@
     "prompt"
   ],
   "license": "GPL-3.0-only",
-  "author": "mirihshov",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/mirihshov/runit.git"
-  },
-  "bugs": {
-    "url": "https://github.com/mirihshov/runit/issues"
-  },
-  "homepage": "https://github.com/mirihshov/runit#readme",
   "bin": {
     "rit": "rit.js"
   },
@@ -48,5 +38,18 @@
   "scripts": {
     "test": "node --test test/verify.test.js test/fence.test.js test/api.test.js test/shellcomp.test.js test/names.test.js test/picker.test.js test/home.test.js test/prompt.test.js test/fetch.test.js test/catalog.test.js test/doctor.test.js test/actions.test.js test/accent.test.js test/complete.test.js test/chat.test.js test/update.test.js test/i18n.test.js",
     "pack:check": "npm pack --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mirihshov/runit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mirihshov/runit/issues"
+  },
+  "homepage": "https://github.com/mirihshov/runit#readme",
+  "author": "mirihshov",
+  "publishConfig": {
+    "access": "public",
+    "tag": "beta"
   }
 }

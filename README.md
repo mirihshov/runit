@@ -6,7 +6,7 @@
 <p align="center">Ask questions, run commands and investigate, always with your permission.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0--beta.5-10baba" alt="Version 1.0.0-beta.5">
+  <img src="https://img.shields.io/badge/version-1.0.0--beta.3-10baba" alt="Version 1.0.0-beta.3">
   <img src="https://img.shields.io/badge/license-GPL--3.0-10baba" alt="License GPL-3.0">
   <img src="https://img.shields.io/badge/node-%3E%3D18-10baba" alt="Node 18 or later">
   <img src="https://img.shields.io/badge/dependencies-0-10baba" alt="No dependencies">
@@ -23,7 +23,7 @@
   <img src="assets/terminal.png" alt="Runit running in a terminal" width="760">
 </p>
 
-Runit is a command-line assistant. Type a question in natural language and it answers. Ask for a task and it proposes the commands, shows what each one will do, and runs them only after you confirm. It works with Nvidia, OpenAI, Anthropic or any model on your own machine.
+Runit is a command-line assistant. Type a question in natural language and it answers. Ask for a task and it proposes the commands, shows what each one will do, and runs them only after you confirm. It works with OpenAI, Anthropic or any model on your own machine.
 
 ## Installation
 
@@ -56,12 +56,11 @@ Package: [runit-term on npm](https://www.npmjs.com/package/runit-term)
 Download and extract the source archive:
 
 ```sh
-mkdir -p runit && tar -xzf runit_1.0.0-beta.5.tar.gz -C runit
-cd runit
+tar -xzf runit-term-1.0.0-beta.5.tar.gz && cd runit
 ./install.sh
 ```
 
-The installer links the `rit` command into `~/.local/bin`, checks that it's included in your `PATH`, and opens the setup assistant when run from an interactive terminal. Use `./install.sh --no-setup` to skip it.
+The installer links the `rit` command into `~/.local/bin`, checks your `PATH`, and opens the setup assistant if you run it from an interactive terminal. Use `./install.sh --no-setup` to skip the assistant.
 
 You can also install it globally from the project folder:
 
