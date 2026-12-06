@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0-beta.6
+
+- La IA responde preguntas sobre Runit con la documentación de `docs/` y el README, en el idioma de la interfaz.
+- `docs/` se incluye en el paquete de npm.
+
 ## 1.0.0-beta.1
 
 Primera versión beta.

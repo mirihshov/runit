@@ -167,6 +167,8 @@ The suite uses `node:test` and covers verification, retries, autocompletion, the
 
 ## Documentation
 
+Full documentation is in [`docs/en`](docs/en/index.md) (English) and [`docs/es`](docs/es/index.md) (Spanish).
+
 See [CHANGELOG.md](CHANGELOG.md) for the release notes.
 
 ## License

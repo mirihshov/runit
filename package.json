@@ -1,6 +1,6 @@
 {
   "name": "runit-term",
-  "version": "1.0.0-beta.5",
+  "version": "1.0.0-beta.6",
   "description": "Runit: asistente de IA para la terminal, sin dependencias",
   "keywords": [
     "terminal",
@@ -19,6 +19,7 @@
     "rit.js",
     "lib/",
     "plugins/",
+    "docs/",
     "install.sh",
     "README.md",
     "README.es.md",
@@ -36,7 +37,7 @@
     "darwin"
   ],
   "scripts": {
-    "test": "node --test test/verify.test.js test/fence.test.js test/api.test.js test/shellcomp.test.js test/names.test.js test/picker.test.js test/home.test.js test/prompt.test.js test/fetch.test.js test/catalog.test.js test/doctor.test.js test/actions.test.js test/accent.test.js test/complete.test.js test/chat.test.js test/update.test.js test/i18n.test.js",
+    "test": "node --test test/verify.test.js test/fence.test.js test/api.test.js test/shellcomp.test.js test/names.test.js test/picker.test.js test/home.test.js test/prompt.test.js test/fetch.test.js test/catalog.test.js test/doctor.test.js test/actions.test.js test/accent.test.js test/complete.test.js test/chat.test.js test/update.test.js test/i18n.test.js test/know.test.js",
     "pack:check": "npm pack --dry-run"
   },
   "repository": {
