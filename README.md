@@ -56,7 +56,7 @@ Package: [runit-term on npm](https://www.npmjs.com/package/runit-term)
 Download and extract the source archive:
 
 ```sh
-mkdir -p runit && tar -xzf runit_1.0.0-beta.5.tar.gz -C runit --strip-components=1
+mkdir -p runit && tar -xzf runit_1.0.0-beta.5.tar.gz -C runit
 cd runit
 ./install.sh
 ```
