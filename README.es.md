@@ -23,7 +23,7 @@
   <img src="assets/terminal.png" alt="Runit funcionando en una terminal" width="760">
 </p>
 
-Runit es un asistente de línea de comandos. Escribes una pregunta en lenguaje natural y responde. Si pides una tarea, propone los comandos, muestra qué hará cada uno, y los ejecuta solo cuando confirmas. Funciona con OpenAI, Anthropic o cualquier modelo en tu propia máquina.
+Runit es un asistente de línea de comandos. Escribes una pregunta en lenguaje natural y responde. Si pides una tarea, propone los comandos, muestra qué hará cada uno, y los ejecuta solo cuando confirmas. Funciona con Nvidia, OpenAI, Anthropic o cualquier modelo en tu propia máquina.
 
 ## Instalación
 
