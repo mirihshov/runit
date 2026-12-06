@@ -56,12 +56,12 @@ Package: [runit-term on npm](https://www.npmjs.com/package/runit-term)
 Download and extract the source archive:
 
 ```sh
-tar -xzf runit_1.0.0-beta.5.tar.gz
+mkdir -p runit && tar -xzf runit_1.0.0-beta.5.tar.gz -C runit --strip-components=1
 cd runit
 ./install.sh
 ```
 
-The installer links the `rit` command into `~/.local/bin`, checks your `PATH`, and opens the setup assistant if you run it from an interactive terminal. Use `./install.sh --no-setup` to skip the assistant.
+The installer links the `rit` command into `~/.local/bin`, checks that it's included in your `PATH`, and opens the setup assistant when run from an interactive terminal. Use `./install.sh --no-setup` to skip it.
 
 You can also install it globally from the project folder:
 
