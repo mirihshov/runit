@@ -53,14 +53,14 @@ Paquete: [runit-term en npm](https://www.npmjs.com/package/runit-term)
 
 ### Instalación manual
 
-Descarga y extrae el código fuente:
+Descarga el archivo `runit_1.0.0-beta.5.tar.gz` y extráelo:
 
 ```sh
 tar -xzf runit_1.0.0-beta.5.tar.gz && cd runit
 ./install.sh
 ```
 
-El instalador enlaza el comando `rit` en `~/.local/bin`, revisa tu `PATH` y abre el asistente de configuración si lo ejecutas desde una terminal interactiva. Usa `./install.sh --no-setup` para omitirlo.
+El instalador enlaza el comando `rit` en `~/.local/bin`, comprueba que esté incluido en tu `PATH` y abre el asistente de configuración si lo ejecutas desde una terminal interactiva. Usa `./install.sh --no-setup` para omitirlo.
 
 También puedes instalarlo globalmente desde la carpeta del proyecto:
 
