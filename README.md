@@ -6,7 +6,7 @@
 <p align="center">Ask questions, run commands and investigate, always with your permission.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0--beta.3-10baba" alt="Version 1.0.0-beta.3">
+  <img src="https://img.shields.io/badge/version-1.0.0--beta.5-10baba" alt="Version 1.0.0-beta.5">
   <img src="https://img.shields.io/badge/license-GPL--3.0-10baba" alt="License GPL-3.0">
   <img src="https://img.shields.io/badge/node-%3E%3D18-10baba" alt="Node 18 or later">
   <img src="https://img.shields.io/badge/dependencies-0-10baba" alt="No dependencies">
