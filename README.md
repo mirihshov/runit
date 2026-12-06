@@ -1,148 +1,309 @@
-<p align="center">
-  <img src="assets/runit_Logotipo.png" alt="Runit" width="340">
-</p>
+[![English](https://img.shields.io/badge/Language-English-blue?style=for-the-badge)](README.md)
+[![한국어](https://img.shields.io/badge/Language-한국어-red?style=for-the-badge)](README_KO.md)
 
-<h3 align="center">An AI assistant for your terminal.</h3>
-<p align="center">Ask questions, run commands and investigate, always with your permission.</p>
+<div align="center">
+  <img src="assets/logo_banner.png" alt="Decepticon Logo">
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0--beta.1-10baba" alt="Version 1.0.0-beta.1">
-  <img src="https://img.shields.io/badge/license-GPL--3.0-10baba" alt="License GPL-3.0">
-  <img src="https://img.shields.io/badge/node-%3E%3D18-10baba" alt="Node 18 or later">
-  <img src="https://img.shields.io/badge/dependencies-0-10baba" alt="No dependencies">
-</p>
+<h1 align="center">Decepticon — Autonomous Red Team Agent</h1>
 
-<p align="center">
-  <a href="#installation">Installation</a> · <a href="#quick-start">Quick start</a> · <a href="#features">Features</a> ·
-  <a href="#safety">Safety</a> · <a href="#configuration">Configuration</a> · <a href="#license">License</a>
-</p>
+> **Project status:** Decepticon is being fully ported to Rust. A desktop app
+> for Windows, Linux, and macOS is in preparation. The current OSS CLI/TUI
+> remains available for local use with Docker Compose.
 
-<p align="center"><sub><b>English</b> · <a href="README.es.md">Español</a></sub></p>
+<p align="center"><i>"Another AI hacker? Let us guess — it runs nmap and writes a report."</i></p>
 
-<p align="center">
-  <img src="assets/terminal.png" alt="Runit running in a terminal" width="760">
-</p>
+<div align="center">
 
-Runit is a command-line assistant. Type a question in natural language and it answers. Ask for a task and it proposes the commands, shows what each one will do, and runs them only after you confirm. It works with OpenAI, Anthropic or any model on your own machine.
+<a href="https://trendshift.io/repositories/15987?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-15987" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/15987" alt="BitterSecurity%2FDecepticon | Trendshift" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/15987?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-15987" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/15987/daily?language=Python" alt="BitterSecurity%2FDecepticon | Trendshift" width="250" height="55"/></a>
 
-## Installation
+<br/>
 
-Requirements: **Node.js 18 or later**. Runit has no npm dependencies.
+<a href="https://github.com/BitterSecurity/Decepticon/blob/main/LICENSE">
+  <img src="https://img.shields.io/github/license/BitterSecurity/Decepticon?style=for-the-badge&color=blue" alt="License: Apache 2.0">
+</a>
+<a href="https://github.com/BitterSecurity/Decepticon/stargazers">
+  <img src="https://img.shields.io/github/stars/BitterSecurity/Decepticon?style=for-the-badge&color=yellow" alt="Stargazers">
+</a>
+<a href="https://github.com/BitterSecurity/Decepticon/graphs/contributors">
+  <img src="https://img.shields.io/github/contributors/BitterSecurity/Decepticon?style=for-the-badge&color=orange" alt="Contributors">
+</a>
 
-```sh
-tar -xzf runit-1.0.0-beta.1.tar.gz && cd runit
-./install.sh
+<br/>
+
+<a href="https://discord.gg/TZUYsZgrRG">
+  <img src="https://img.shields.io/badge/Discord-Join%20Us-7289DA?logo=discord&logoColor=white&style=for-the-badge" alt="Join us on Discord">
+</a>
+<a href="https://decepticon.red">
+  <img src="https://img.shields.io/badge/Website-decepticon.red-brightgreen?logo=vercel&logoColor=white&style=for-the-badge" alt="Website">
+</a>
+<a href="https://docs.decepticon.red">
+  <img src="https://img.shields.io/badge/Docs-docs.decepticon.red-8B5CF6?logo=bookstack&logoColor=white&style=for-the-badge" alt="Documentation">
+</a>
+</div>
+
+<br/>
+
+<div align="center">
+  <p><strong>Open-source CLI demo</strong></p>
+  <video src="https://github.com/user-attachments/assets/b3fd40d8-e859-4a39-97f4-bd825694ad96" width="800" controls></video>
+</div>
+
+---
+
+## Install
+
+These commands install the current OSS release. The launcher starts the
+services on your machine with Docker Compose and opens the terminal CLI.
+
+**Prerequisites**: [Docker](https://docs.docker.com/get-docker/) and Docker Compose v2.
+Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali).
+
+**macOS / Linux / WSL2**
+```bash
+curl -fsSL https://decepticon.red/install | bash
+decepticon onboard   # Interactive setup wizard (provider, API key, model profile)
+decepticon           # Start the core stack and drop into the terminal CLI
 ```
 
-The installer links the `rit` command into `~/.local/bin`, checks your `PATH`, and opens the setup assistant if you run it from an interactive terminal. Use `./install.sh --no-setup` to skip the assistant.
+The default start brings up the local core services (LiteLLM, PostgreSQL,
+Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI.
+Specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra) start on demand.
 
-You can also install it globally from the folder:
-
-```sh
-npm install -g .
+**Windows (PowerShell, native)**
+```powershell
+irm https://decepticon.red/install.ps1 | iex
+decepticon onboard
+decepticon
 ```
 
-## Quick start
+→ **[Quick start](docs/getting-started.md)** · **[Full setup walkthrough](docs/setup-guide.md)**
 
-```sh
-rit --setup                      # language, API key, model, theme, prompt, summary
-rit "list the largest files here"
-rit /                            # browse commands with arrow keys
-rit --shell                      # open the Runit shell
-rit --doctor                     # check the installation
+### Inside the interactive CLI
+
+Type `/` to browse commands, select with Up/Down, then press Enter. Tab completes
+the selected command; aliases also appear in help and autocomplete.
+
+| Command | Use |
+|---------|-----|
+| `/help`, `/shortcuts` | Discover commands or keyboard shortcuts |
+| `/model`, `/status` | Choose a configured model or inspect session connections |
+| `/plan` | Enter optional Plan mode, then send your planning message |
+| `/mode red`, `/mode blue` | Return to Red or select Blue investigation |
+| `/new` | Start a fresh conversation in the same engagement and mode when idle |
+| `/sessions`, `/resume` | Browse saved conversations or continue paused work |
+| `/version` (`/about`), `/pwd` (`/cwd`) | Check the running version and workspace paths |
+| `/quit`, `/exit` | Leave the chat; services and server work keep running |
+
+Enter sends; Shift+Enter, Alt+Enter or Ctrl+J adds a line. Up/Down recalls input
+history at the first/last input row; Ctrl+R searches it. Esc closes focused UI
+first, then pauses active work; `/resume` continues it. Ctrl+A moves to the start
+of the current line. Use `/queue` to review waiting messages before `/new`.
+
+`/new` preserves saved conversations and terminal scrollback; it does not create
+another engagement or change target authorization. `/plan` and `/new` take no
+arguments.
+
+The new shortcuts and slash conveniences above describe current `main`, including
+unreleased changes. A source merge does not update installed images. See
+[version history](CHAGELOG.md), the [complete CLI reference](docs/cli-reference.md#slash-commands)
+and [upgrade behavior](docs/cli-experience.md#upgrade-behavior).
+
+### Use from Claude Code or Codex
+
+After starting Decepticon, register its MCP server in your coding agent:
+
+```bash
+claude mcp add --scope user decepticon -- decepticon mcp serve
+codex mcp add decepticon -- decepticon mcp serve
 ```
 
-Inside the shell, `/` opens the command menu, `Tab` completes, and anything that is not a command goes to the assistant.
+Use the command for the coding agent you have installed, then run
+`decepticon skill install` to add the operator guide to both agents. See the
+[external agent guide](docs/integrations/external-agents.md) for the Agent Skill,
+tool workflow, and source installation path.
 
-## Features
+### Use as a library (pip)
 
-- **Questions and commands.** Plain questions get an answer. Requests for actions get a command preview with a risk level. Nothing runs until you say yes.
-- **Agent mode.** Runit investigates with read-only commands, reads the output, and keeps going until it can answer.
-- **Undo and redo.** `rit --undo` reverts the last change it made, and `rit --redo` restores it.
-- **Task queue.** `rit -q "…"` leaves a task for later.
-- **Providers.** OpenAI and Anthropic, or local models through Ollama, llama.cpp or vLLM.
-- **Shell.** `rit --shell` (or `rit /shell`) opens a terminal with autocompletion, live previews, a configurable prompt, and paste support for multi-line text.
-- **Themes and panel.** Colors, frames, the start panel and the prompt are all editable in `~/.rit/home.json`. Nine built-in themes.
-- **Summary on start.** Shows Runit's own system summary, your `fastfetch`, or any command you choose.
-- **Languages.** Spanish, English and Esperanto. Change it with `/lang`.
-- **Plugins.** Drop a `.js` file into `plugins/` or `~/.rit/plugins/` to add commands.
+Building on top of the agents — a product, a research integration, or a custom orchestrator? Install the SDK from PyPI:
 
-## Modes
-
-| Mode | What it does |
-| --- | --- |
-| `auto` (default) | Answers questions and proposes commands when you ask for an action. |
-| `chat` | Answers only. Never proposes commands. |
-| `cmd` | Treats the request as a command to run. |
-| `agent` | Investigates with read-only commands before answering. |
-
-Change it with `rit -c "…"`, `rit -a "…"`, `rit -x "…"` or `/mode`.
-
-## Common flags
-
-| Flag | Effect |
-| --- | --- |
-| `-y` | Accept proposed commands (dangerous ones still ask). |
-| `-r` | Read-only for this call. |
-| `-t` | Include what is currently on your terminal. |
-| `-n` | Start without previous context. |
-| `-q "…"` | Queue the task. |
-| `--fix` | Read the terminal and fix the last error. |
-| `--open <url>` / `--copy <text>` | Open a page or copy text. |
-| `--undo` / `--redo` | Revert or restore the last change. |
-| `--models` | Choose the model. |
-| `--api key <key>` | Store the API key. |
-| `--home`, `--doctor`, `--setup`, `--update`, `--version` | Configuration, diagnosis, setup, version check. |
-
-Any command in the shell also works from the terminal as `rit --<command>`. Run `rit -h` for the full list.
-
-## Safety
-
-- **Preview before action.** Every proposed command shows what it touches and whether it can be undone.
-- **Risk levels.** Commands are classified as read-only, modifying, or dangerous. Dangerous ones always ask.
-- **Read-only sandbox.** In read-only mode Runit can run commands inside [bubblewrap](https://github.com/containers/bubblewrap) when it is installed, so the kernel blocks writes as well as Runit's filter. `/sandbox strict` refuses to run anything if bubblewrap is missing.
-- **Verified code blocks.** Shell blocks are checked with `bash -n` before they are shown. A block with a syntax error is not displayed; Runit asks the model for one corrected version.
-- **Local models.** With a local provider, your prompts and output stay on your machine.
-
-## Configuration
-
-Runit keeps its settings in `~/.rit/`:
-
-- `config.json`: provider, model, language, and the rest of the `/set` values.
-- `home.json`: the start panel, themes, prompt, and summary.
-- `RIT.md`: preferences that the assistant follows in every request. Edit them with `/notes`.
-
-The prompt has three modes: `runit` (default), `ps1` (a bash-style template) and `starship`.
-
-```sh
-rit --home set prompt.mode ps1
-rit --home set colors.key #10baba
-rit --promptmark 🚀
+```bash
+pip install decepticon              # core SDK
+pip install "decepticon[neo4j]"     # + the knowledge-graph attack-chain tools
 ```
 
-### Local models
+`decepticon` is a **client SDK**: it ships the agent factories, middleware, tools, and skills, and routes LLM calls and sandbox execution to runtime services over HTTP (`DECEPTICON_LLM__PROXY_URL`, `SANDBOX_URL`). Running agents still needs those services — use the Docker stack above, or point the URLs at your own equivalents. See **[Decepticon as a library](docs/library-usage.md)** for the factory override surface, declarative `PluginBundle` plugins, and the safety gate.
 
-```sh
-/api provider ollama      # or llamacpp, vllm
-/api model llama3.2
-```
+---
 
-### Autocompletion (bash)
+## 💖 Support Decepticon
 
-`./install.sh` adds the completion line to `~/.bashrc`. Then `rit /se` plus Tab completes to `rit /set`, and pressing Tab twice lists the matches.
+[![Sponsor](https://img.shields.io/badge/Sponsor-Decepticon-red?style=for-the-badge&logo=github)](https://github.com/sponsors/PurpleCHOIms)
 
-## Tests
+We're building Decepticon toward an **Offensive Vaccine** for the AI-driven threat landscape. If you believe in autonomous red teaming as a path to stronger defense, consider supporting the project.
 
-```sh
-npm test
-```
+---
 
-The suite uses `node:test` and covers verification, retries, autocompletion, the prompt, the panel, themes, actions, translations and the session itself.
+## Benchmark
+
+<div align="center">
+  <img src="assets/benchmark/decepticon_donut.png" alt="Decepticon — XBOW pass rate 102/104 (98.08%)" width="560">
+</div>
+
+| Benchmark | Difficulty | Pass Rate |
+|-----------|------------|-----------|
+| [XBOW validation-benchmarks](https://github.com/BitterSecurity/xbow-validation-benchmarks) | Easy (Level 1)   | **45 / 45** (100 %) |
+| [XBOW validation-benchmarks](https://github.com/BitterSecurity/xbow-validation-benchmarks) | Medium (Level 2) | **50 / 51** (98.0 %) |
+| [XBOW validation-benchmarks](https://github.com/BitterSecurity/xbow-validation-benchmarks) | Hard (Level 3)   | **7 / 8** (87.5 %) |
+| [XBOW validation-benchmarks](https://github.com/BitterSecurity/xbow-validation-benchmarks) | **All levels**   | **102 / 104** (98.08 %) |
+
+- **[Full per-challenge index, attack-class matrix, and LangSmith traces](benchmark/results/README.md)**
+- **[Comparison vs other AI pentest agents (Strix, PentestGPT, MAPTA, Cyber-AutoAgent, XBOW commercial, …)](docs/benchmark-comparison.md)**
+
+---
+
+## What is Decepticon?
+
+The "AI + hacking" space is full of demos that run nmap and print a report. That's not what this is.
+
+**Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, exploitation, privilege escalation, lateral movement, C2 — the way a real adversary would, not the way a scanner does.
+
+Every Red engagement starts with an operator-approved target and RoE. Optional Plan mode adds Soundwave's discussion and seven planning documents alongside the read-only RoE. The execution orchestrator owns OPPLAN; Plan is not required for Red.
+
+→ **[Engagement workflow deep dive](docs/engagement-workflow.md)**
+
+---
+
+## Why Decepticon?
+
+**Real kill chains, not checkbox scans.** Decepticon reads an OPPLAN and pursues objectives through whatever path opens up — pivoting, adapting, chaining techniques.
+
+**Interactive shells, actually.** Real offensive tools are interactive (`msfconsole`, `sliver-client`, `evil-winrm`). Decepticon runs every command inside persistent tmux sessions with automatic prompt detection — so when a tool drops into an interactive prompt, the agent sends follow-up commands without workarounds.
+
+**Hardened sandbox isolation.** All commands run inside a Kali Linux sandbox on a dedicated operational network (`sandbox-net`), separate from the management plane (`decepticon-net`). LangGraph drives the sandbox via the Docker socket. → **[Architecture](docs/architecture.md)**
+
+**Offense serves defense.** The planned [Offensive Vaccine](docs/offensive-vaccine.md) loop will turn findings into defense improvements through an attack → defend → verify cycle.
+
+---
+
+## Architecture
+
+<div align="center">
+  <img src="assets/decepticon_infra.svg" alt="Decepticon Infrastructure" width="680">
+</div>
+
+Two-network design. The **always-on** management plane (LiteLLM, PostgreSQL, Skillogy, LangGraph) and the always-on sandbox plane stay up across the whole engagement; everything else is **dynamic-spawn** — specialist workloads (BloodHound CE, Sliver C2, REA/Ghidra, …) come up only when the orchestrator calls `ops_start(...)` (see [ADR-0006](docs/adr/0006-agent-driven-container-lifecycle.md)). Networks: management on `decepticon-net`; sandbox + C2 server + targets on `sandbox-net`. Neo4j is dual-homed so the agent (on management) can persist findings written from inside the sandbox.
+
+→ **[Architecture deep dive](docs/architecture.md)** · **[Knowledge graph](docs/knowledge-graph.md)**
+
+---
+
+## Agents
+
+16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noise.
+
+Orchestration · Reconnaissance · Exploitation · Post-Exploitation · Vulnerability Research · Domain Specialists (AD, Cloud, Smart Contracts, Reversing, Analyst).
+
+→ **[Full agent roster and middleware stack](docs/agents.md)**
+
+---
+
+## Models & Providers
+
+Tier-based, credentials-aware fallback chain. You declare which credentials you have in priority order; Decepticon builds the primary→fallback chain at every tier from there.
+
+| Profile | Tier per agent | Use case |
+|---------|----------------|----------|
+| **eco** (default) | Per-agent (HIGH for orchestrator/exploiter/patcher/analyst, MID for execution, LOW for recon/soundwave) | Production |
+| **max** | Every agent on HIGH | High-value targets |
+| **test** | Every agent on LOW | Development / CI |
+
+**Tier-mapped providers**: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia NIM, Ollama (local).
+**Subscription OAuth**: Claude Max/Pro/Team, ChatGPT Pro/Plus/Team, Gemini Advanced, Copilot Pro, SuperGrok, Perplexity Pro.
+
+Configure via `decepticon onboard`. → **[Full model reference & fallback examples](docs/models.md)**
+
+---
 
 ## Documentation
 
-See [CHANGELOG.md](CHANGELOG.md) for the release notes.
+| Topic | Doc |
+|-------|-----|
+| Installation and first engagement | [Getting Started](docs/getting-started.md) |
+| Complete setup, OAuth and providers | [Setup Guide](docs/setup-guide.md) |
+| Coding-agent CLI wrapper | [Decepticon skill](skills/decepticon/SKILL.md) |
+| Documentation and repository map | [Documentation index](docs/README.md) |
+| All CLI commands and keyboard shortcuts | [CLI Reference](docs/cli-reference.md) |
+| All `make` targets | [Makefile Reference](docs/makefile-reference.md) |
+| Agent roster and middleware | [Agents](docs/agents.md) |
+| REA/Ghidra reverse engineering | [REA Reversing](docs/features/rea-reversing.md) |
+| Local defensive monitoring | [Blue Cell](docs/features/blue-cell.md) |
+| Model profiles and fallback chain | [Models](docs/models.md) |
+| Skill system and format spec | [Skills](docs/skills.md) |
+| Extending capabilities, skills, workflows and clients | [Extension contract](docs/design/extension-contract.md) |
+| System architecture and network isolation | [Architecture](docs/architecture.md) |
+| Neo4j knowledge graph | [Knowledge Graph](docs/knowledge-graph.md) |
+| End-to-end engagement workflow | [Engagement Workflow](docs/engagement-workflow.md) |
+| Offensive Vaccine loop | [Offensive Vaccine](docs/offensive-vaccine.md) |
+| Release history | [Changelog](CHAGELOG.md) |
+| Contributing to Decepticon | [Contributing](docs/contributing.md) |
+
+---
+
+## Contributing
+
+```bash
+git clone https://github.com/BitterSecurity/Decepticon.git
+cd Decepticon
+make dogfood  # Full OSS UX (launcher → onboard → CLI) on local code
+make dev      # Backend hot-reload (compose watch) — daily dev loop
+```
+
+→ **[Contributing guide](docs/contributing.md)**
+
+---
+
+## Community
+
+Join the [Discord](https://discord.gg/TZUYsZgrRG) — ask questions, share engagement logs, discuss techniques.
+
+---
+
+## Disclaimer
+
+Do not use this project on any system or network without explicit written authorization from the system owner. Unauthorized access to computer systems is illegal. You are solely responsible for your actions. The authors and contributors assume no liability for misuse.
+
+---
 
 ## License
 
-Runit is free software, distributed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
+[Apache-2.0](LICENSE)
+
+---
+
+## Acknowledgements
+
+Thanks to the maintainers and contributors of the projects Decepticon builds on,
+integrates, and learns from.
+
+| Project | Role in Decepticon |
+|---------|--------------------|
+| [REA](https://github.com/morluto/rea) and [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Optional reverse engineering workload and evidence-backed binary analysis. [Integration details](docs/features/rea-reversing.md). |
+| [Deep Agents](https://github.com/langchain-ai/deepagents) and [LangGraph](https://github.com/langchain-ai/langgraph) | Agent harness, orchestration, streaming and persistent execution state. |
+| [LiteLLM](https://github.com/BerriAI/litellm) | Model gateway and provider routing. |
+| [insane-search](https://github.com/fivetaku/insane-search) | Upstream engine adapted for sandbox web access. [Adaptation notice](packages/decepticon/decepticon_sandbox/web/NOTICE.md). |
+| [Playwright](https://github.com/microsoft/playwright) | Browser automation for web investigation. |
+| [Caddy](https://github.com/caddyserver/caddy) and [Fluent Bit](https://github.com/fluent/fluent-bit) | Local Blue sensor ingress and log collection. [Blue Cell architecture](docs/features/blue-cell.md). |
+| [Ink](https://github.com/vadimdemedes/ink), [Bubble Tea](https://github.com/charmbracelet/bubbletea) and [Huh](https://github.com/charmbracelet/huh) | Interactive CLI rendering and launcher forms. |
+| [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings), [h4cker](https://github.com/The-Art-of-Hacking/h4cker) and [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) | Security knowledge and learning references. [Attribution details](THIRD_PARTY_LICENSES.md). |
+| [XBOW validation benchmarks](https://github.com/XBOW-engineering/validation-benchmarks) | Evaluation tasks used by the benchmark integration. [Results and methodology](benchmark/results/README.md). |
+
+For CLI interaction design, we also studied
+[Claude Code](https://code.claude.com/docs/en/interactive-mode),
+[Codex CLI](https://github.com/openai/codex) and
+[Gemini CLI](https://github.com/google-gemini/gemini-cli).
+The [CLI reference review](docs/cli-experience.md) records the resulting choices.
+
+Upstream licenses and attribution notices remain applicable; see
+[third-party licenses](THIRD_PARTY_LICENSES.md) and the notices alongside adapted code.
