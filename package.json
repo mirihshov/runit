@@ -1,6 +1,7 @@
+
 {
   "name": "runit",
-  "version": "1.0.0-beta.1",
+  "version": "1.0.0-beta.5",
   "description": "Runit: asistente de IA para la terminal, sin dependencias",
   "keywords": [
     "terminal",
@@ -12,6 +13,15 @@
     "prompt"
   ],
   "license": "GPL-3.0-only",
+  "author": "mirihshov",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mirihshov/runit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mirihshov/runit/issues"
+  },
+  "homepage": "https://github.com/mirihshov/runit#readme",
   "bin": {
     "rit": "rit.js"
   },
