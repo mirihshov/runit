@@ -27,16 +27,42 @@ Runit is a command-line assistant. Type a question in natural language and it an
 
 ## Installation
 
-Requirements: **Node.js 18 or later**. Runit has no npm dependencies.
+Requirements: **Node.js 18 or later**.
+
+### npm (recommended)
+
+Install Runit globally:
 
 ```sh
-tar -xzf runit-1.0.0-beta.1.tar.gz && cd runit
+npm install -g runit-term
+```
+
+Then start Runit:
+
+```sh
+rit
+```
+
+Update to the latest version:
+
+```sh
+npm update -g runit-term
+```
+
+Package: [runit-term on npm](https://www.npmjs.com/package/runit-term)
+
+### Manual installation
+
+Download and extract the source archive:
+
+```sh
+tar -xzf runit-term-1.0.0-beta.3.tar.gz && cd runit
 ./install.sh
 ```
 
 The installer links the `rit` command into `~/.local/bin`, checks your `PATH`, and opens the setup assistant if you run it from an interactive terminal. Use `./install.sh --no-setup` to skip the assistant.
 
-You can also install it globally from the folder:
+You can also install it globally from the project folder:
 
 ```sh
 npm install -g .
