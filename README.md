@@ -23,7 +23,7 @@
   <img src="assets/terminal.png" alt="Runit running in a terminal" width="760">
 </p>
 
-Runit is a command-line assistant. Type a question in natural language and it answers. Ask for a task and it proposes the commands, shows what each one will do, and runs them only after you confirm. It works with OpenAI, Anthropic or any model on your own machine.
+Runit is a command-line assistant. Type a question in natural language and it answers. Ask for a task and it proposes the commands, shows what each one will do, and runs them only after you confirm. It works with Nvidia, OpenAI, Anthropic or any model on your own machine.
 
 ## Installation
 
