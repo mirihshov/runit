@@ -29,14 +29,40 @@ Runit es un asistente de línea de comandos. Escribes una pregunta en lenguaje n
 
 Requisitos: **Node.js 18 o superior**. Runit no tiene dependencias de npm.
 
+### Desde npm (recomendado)
+
+Instala Runit globalmente:
+
 ```sh
-tar -xzf runit-1.0.0-beta.1.tar.gz && cd runit
+npm install -g runit-term
+```
+
+Después, ejecútalo con:
+
+```sh
+rit
+```
+
+Para actualizar a la última versión:
+
+```sh
+npm update -g runit-term
+```
+
+Paquete: [runit-term en npm](https://www.npmjs.com/package/runit-term)
+
+### Instalación manual
+
+Descarga y extrae el código fuente:
+
+```sh
+tar -xzf runit-term-1.0.0-beta.3.tar.gz && cd runit
 ./install.sh
 ```
 
-El instalador enlaza el comando `rit` en `~/.local/bin`, revisa tu `PATH`, y abre el asistente de configuración si lo ejecutas desde una terminal interactiva. Usa `./install.sh --no-setup` para omitirlo.
+El instalador enlaza el comando `rit` en `~/.local/bin`, revisa tu `PATH` y abre el asistente de configuración si lo ejecutas desde una terminal interactiva. Usa `./install.sh --no-setup` para omitirlo.
 
-También puedes instalarlo globalmente desde la carpeta:
+También puedes instalarlo globalmente desde la carpeta del proyecto:
 
 ```sh
 npm install -g .
