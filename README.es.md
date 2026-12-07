@@ -174,3 +174,5 @@ Consulta [CHANGELOG.md](CHANGELOG.md) para las notas de la versión.
 ## Licencia
 
 Runit es software libre, distribuido bajo la [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
+
+Runit apoya al pueblo palestino 🇵🇸 
