@@ -56,7 +56,7 @@ Paquete: [runit-term en npm](https://www.npmjs.com/package/runit-term)
 Descarga y extrae el código fuente:
 
 ```sh
-tar -xzf runit-term-1.0.0-beta.5.tar.gz && cd runit
+tar -xzf runit-term-1.0.0-beta.6.tar.gz && cd runit
 ./install.sh
 ```
 
