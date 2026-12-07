@@ -4,6 +4,8 @@
 
 - La IA responde preguntas sobre Runit con la documentación de `docs/` y el README, en el idioma de la interfaz.
 - `docs/` se incluye en el paquete de npm.
+- La IA indica la licencia correcta (GPL-3.0-only) en lugar de MIT.
+- El paquete se publica como `rit-runit`.
 
 ## 1.0.0-beta.1
 

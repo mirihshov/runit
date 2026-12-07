@@ -9,7 +9,7 @@
 ## From the release archive
 
 ```sh
-tar -xzf runit-term-1.0.0-beta.5.tar.gz && cd runit
+tar -xzf rit-runit-1.0.0-beta.5.tar.gz && cd runit
 ./install.sh
 ```
 
@@ -39,7 +39,7 @@ npm install -g .
 From the registry (once published):
 
 ```sh
-npm install -g runit-term@beta
+npm install -g rit-runit@beta
 ```
 
 The command is always `rit`.
@@ -67,7 +67,7 @@ Remove the link and, if you installed with npm, the package:
 
 ```sh
 rm ~/.local/bin/rit
-npm uninstall -g runit-term
+npm uninstall -g rit-runit
 rm -rf ~/.rit           # your settings, notes and history
 ```
 

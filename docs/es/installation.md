@@ -9,7 +9,7 @@
 ## Desde el archivo de la versión
 
 ```sh
-tar -xzf runit-term-1.0.0-beta.5.tar.gz && cd runit
+tar -xzf rit-runit-1.0.0-beta.5.tar.gz && cd runit
 ./install.sh
 ```
 
@@ -39,7 +39,7 @@ npm install -g .
 Desde el registro de npm (cuando esté publicado):
 
 ```sh
-npm install -g runit-term@beta
+npm install -g rit-runit@beta
 ```
 
 El comando siempre es `rit`.
@@ -67,7 +67,7 @@ Quita el enlace y, si lo instalaste con npm, el paquete:
 
 ```sh
 rm ~/.local/bin/rit
-npm uninstall -g runit-term
+npm uninstall -g rit-runit
 rm -rf ~/.rit           # tus ajustes, notas e historial
 ```
 

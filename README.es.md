@@ -6,7 +6,7 @@
 <p align="center">Haz preguntas, ejecuta comandos e investiga, siempre con tu permiso.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versión-1.0.0--beta.6-10baba" alt="Versión 1.0.0-beta.6">
+  <img src="https://img.shields.io/badge/versión-1.0.0--beta.3-10baba" alt="Versión 1.0.0-beta.3">
   <img src="https://img.shields.io/badge/licencia-GPL--3.0-10baba" alt="Licencia GPL-3.0">
   <img src="https://img.shields.io/badge/node-%3E%3D18-10baba" alt="Node 18 o superior">
   <img src="https://img.shields.io/badge/dependencias-0-10baba" alt="Sin dependencias">
@@ -34,7 +34,7 @@ Requisitos: **Node.js 18 o superior**. Runit no tiene dependencias de npm.
 Instala Runit globalmente:
 
 ```sh
-npm install -g runit-term
+npm install -g rit-runit
 ```
 
 Después, ejecútalo con:
@@ -46,17 +46,17 @@ rit
 Para actualizar a la última versión:
 
 ```sh
-npm update -g runit-term
+npm update -g rit-runit
 ```
 
-Paquete: [runit-term en npm](https://www.npmjs.com/package/runit-term)
+Paquete: [rit-runit en npm](https://www.npmjs.com/package/rit-runit)
 
 ### Instalación manual
 
 Descarga y extrae el código fuente:
 
 ```sh
-tar -xzf runit-term-1.0.0-beta.6.tar.gz && cd runit
+tar -xzf rit-runit-1.0.0-beta.5.tar.gz && cd runit
 ./install.sh
 ```
 
@@ -175,4 +175,5 @@ Consulta [CHANGELOG.md](CHANGELOG.md) para las notas de la versión.
 
 Runit es software libre, distribuido bajo la [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
 
-Runit apoya al pueblo palestino 🇵🇸 
+
+Runit apoya al pueblo palestino 🇵🇸

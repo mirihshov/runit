@@ -1,5 +1,5 @@
 {
-  "name": "runit-term",
+  "name": "rit-runit",
   "version": "1.0.0-beta.6",
   "description": "Runit: asistente de IA para la terminal, sin dependencias",
   "keywords": [
