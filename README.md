@@ -56,7 +56,7 @@ Package: [rit-runit on npm](https://www.npmjs.com/package/rit-runit)
 Download and extract the source archive:
 
 ```sh
-tar -xzf rit-runit-1.0.0-beta.5.tar.gz && cd runit
+tar -xzf rit-runit-1.0.0-beta.6.tar.gz && cd runit
 ./install.sh
 ```
 
