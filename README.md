@@ -92,7 +92,7 @@ Inside the shell, `/` opens the command menu, `Tab` completes, and anything that
 - **Summary on start.** Shows Runit's own system summary, your `fastfetch`, or any command you choose.
 - **Languages.** Spanish, English and Esperanto. Change it with `/lang`.
 - **Plugins.** Drop a `.js` file into `plugins/` or `~/.rit/plugins/` to add commands.
-- **Large files.** `/resume <file> [focus]` summarizes files too big for one request, in chunks, with a local cache.
+- **Large files.** `/resume <file> [focus]` summarizes text, PDF and Word files too big for one request, in chunks, with a local cache (PDF needs `pdftotext`).
 - **Scheduled tasks.** `/schedule add "0 9 * * 1-5" "task"` runs read-only tasks through systemd user timers (Linux).
 - **Doctor with repairs.** `rit --doctor` checks the installation and offers to fix what is safe, after your confirmation. `--dry-run` only lists the fixes.
 - **Markdown.** Answers render tables, lists, quotes and framed code blocks in the terminal. Turn it off with `/set markdown off`.
@@ -178,6 +178,3 @@ See [CHANGELOG.md](CHANGELOG.md) for the release notes.
 ## License
 
 Runit is free software, distributed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
-
-
-Runit supports the Palestinian people 🇵🇸

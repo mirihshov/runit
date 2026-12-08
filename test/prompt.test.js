@@ -83,3 +83,10 @@ test('ps1 por defecto usa el acento del tema, no colores fijos', () => {
   assert.ok(ps1.includes('\\A'));
   assert.ok(!ps1.includes('1;32m'));
 });
+
+test('el prompt base permite el Markdown renderizado (tablas, listas, citas)', () => {
+  const P = lib('prompts.js');
+  assert.ok(!/NO uses markdown/.test(P.base), 'no prohíbe el Markdown');
+  assert.ok(!/Nada de .*tablas/.test(P.base), 'no prohíbe tablas');
+  assert.match(P.base, /tablas/);
+});

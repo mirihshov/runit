@@ -41,7 +41,7 @@ The shell has a menu: type `/` and pick a command with the arrow keys. `rit /` a
 | `/readonly` | `[on|off]` | read-only mode: no rm, dd, mkfs… (on \| off) |
 | `/rec` |  | recorded terminal: Runit can read what happened in it |
 | `/redo` | `[no.]` | redo what you just undid |
-| `/resume` | `<file> [focus]` | summarize a large file in chunks · /resume <file> [focus] |
+| `/resume` | `<file> [focus]` | summarize a large text, PDF or Word file in chunks · /resume <file> [focus] |
 | `/sandbox` | `[auto|strict|off|test]` | real isolation with bubblewrap in read-only mode (auto \| strict \| off \| test) |
 | `/schedule` | `add "<when>" "<task>" | list | run <id> | log <id> | rm <id>` | scheduled tasks with systemd (read-only, unattended) |
 | `/set` | `[setting value]` | change settings (/help set) |

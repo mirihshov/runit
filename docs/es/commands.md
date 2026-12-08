@@ -41,7 +41,7 @@ La shell tiene un menú: escribe `/` y elige un comando con las flechas. `rit /`
 | `/readonly` | `[on|off]` | modo solo lectura: nada de rm, dd, mkfs… (on \| off) |
 | `/rec` |  | terminal grabada: Runit puede leer lo que pasó en ella |
 | `/redo` | `[nº]` | rehacer lo que acabas de deshacer |
-| `/resume` | `<archivo> [enfoque]` | resume un archivo grande por trozos · /resume <archivo> [enfoque] |
+| `/resume` | `<archivo> [enfoque]` | resume un archivo grande (texto, PDF o Word) por trozos · /resume <archivo> [enfoque] |
 | `/sandbox` | `[auto|strict|off|test]` | aislamiento real con bubblewrap en solo lectura (auto \| strict \| off \| test) |
 | `/schedule` | `add "<cuándo>" "<tarea>" | list | run <id> | log <id> | rm <id>` | tareas programadas con systemd (solo lectura, desatendidas) |
 | `/set` | `[ajuste valor]` | cambiar ajustes (/help set) |

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 const { __t } = require('./lib/i18n');
+const { ensureCwd } = require('./lib/cwd');
 // Runit — asistente de IA + terminal. Node 18+, cero dependencias.
 //   rit "pregunta o comando"   respuesta suelta con su diseño, sin abrir sesión (por defecto)
 //   rit                         pantalla de inicio (cómo llamarla) · no abre nada
@@ -55,6 +56,7 @@ async function oneshot(text, mode, canRun, fresh) {
   process.env.RIT = process.env.WAY = process.env.MINIA = '1';                  // tu ~/.bashrc/.zshrc puede comprobarlo: [ -z "$RIT" ] && fastfetch
   require('fs').mkdirSync(P.dir, { recursive: true });
   const args = process.argv.slice(2);
+  if (ensureCwd()) process.stderr.write('\x1b[2m' + require('./lib/i18n').__t('la carpeta actual ya no existe: trabajo desde tu carpeta personal') + '\x1b[0m\n');
   if (args[0] === '--run-scheduled') {                                                       // lo llama systemd: ejecuta una tarea programada sin interacción
     const r = await require('./lib/schedule').runScheduled(args[1]);
     if (!r) process.exitCode = 1;

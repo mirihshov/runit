@@ -87,3 +87,19 @@ test('el modo de la sesión se restaura después de una tarea', async () => {
   assert.equal(S.mode, 'auto');
   assert.equal(S.roCall, false);
 });
+
+test('un fallo de la tarea notifica con urgencia crítica y el registro', () => {
+  const { parse } = lib('notify.js');
+  const e = { id: 'abc999', task: 'resume | errores' };
+  const spec = parse(SC.noticeSpec(e, 'HTTP 500: caído', '', '/x/abc999-2026.log'));
+  assert.equal(spec.urgency, 'critical');
+  assert.match(spec.title, /fallida/);
+  assert.match(spec.title + spec.msg, /abc999/);
+  assert.ok(spec.msg.includes('HTTP 500'), spec.msg);
+});
+
+test('una ejecución correcta notifica con urgencia normal', () => {
+  const { parse } = lib('notify.js');
+  const spec = parse(SC.noticeSpec({ id: 'abc1', task: 'hola' }, '', 'Todo bien', '/x/abc1.log'));
+  assert.equal(spec.urgency, 'normal');
+});

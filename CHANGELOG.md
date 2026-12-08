@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.0-beta.13
+
+- Fix: deleting the folder you were working in made every command fail with "no such file or directory, uv_cwd". Runit now works from your home folder when the current folder no longer exists, and shows a one-line notice at startup.
+- Fix: the command log is recreated if `~/.rit` was deleted during a session, instead of losing entries without a message.
+
+## 1.0.0-beta.12
+
+- Fix: the base prompt forbade Markdown (tables, headings, quotes, lists). It now allows Markdown, which the terminal renders since beta.10. Stored copies of the old prompt are replaced by the new default on load.
+- Note: a line in your `RIT.md` notes that forbids Markdown overrides the default. Remove it with `/notes edit`.
+- `/resume` reads Word (`.docx`) files directly and PDFs through `pdftotext` (poppler-utils). If `pdftotext` is missing, the message says which package to install.
+- Scheduled tasks notify a failure with critical urgency and the name of the log file. Successful runs keep the normal notification.
+
 ## 1.0.0-beta.11
 
 - Documentation fixes: README and installation pages show the current version and the real folder name (`rit-runit`).
