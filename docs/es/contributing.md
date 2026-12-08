@@ -38,7 +38,7 @@ Ejecuta `npm test`. La prueba `i18n.test.js` falla si una cadena `__t('…')` no
 
 ## Documentación
 
-Cuando cambie un comando o un ajuste, actualiza la página correspondiente en `docs/en/` y `docs/es/`. La tabla de comandos de `comandos.md` se genera desde el código; vuelve a generarla al añadir comandos.
+Cuando cambie un comando o un ajuste, actualiza la página correspondiente en `docs/en/` y `docs/es/`. La tabla de comandos de `commands.md` se mantiene a mano: añade una fila por cada comando nuevo y mantén la tabla en orden alfabético.
 
 ## Pull requests
 

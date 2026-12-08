@@ -55,6 +55,11 @@ async function oneshot(text, mode, canRun, fresh) {
   process.env.RIT = process.env.WAY = process.env.MINIA = '1';                  // tu ~/.bashrc/.zshrc puede comprobarlo: [ -z "$RIT" ] && fastfetch
   require('fs').mkdirSync(P.dir, { recursive: true });
   const args = process.argv.slice(2);
+  if (args[0] === '--run-scheduled') {                                                       // lo llama systemd: ejecuta una tarea programada sin interacción
+    const r = await require('./lib/schedule').runScheduled(args[1]);
+    if (!r) process.exitCode = 1;
+    return;
+  }
   if (args[0] === '--version' || args[0] === '-v') { process.stdout.write(`${require('./lib/update').NAME} v${require('./lib/update').VERSION}\n`); return; }
   if (args[0] === '--update') {                                                             // rit --update: ¿hay versión nueva en npm?
     const u = require('./lib/update').check(), write = t => process.stdout.write(t + '\n');
@@ -109,7 +114,10 @@ async function oneshot(text, mode, canRun, fresh) {
   if (a0.startsWith('--') || (a0.startsWith(PFX) && a0.length > PFX.length)) {
     S.mode = 'auto';
     const bare = a0.startsWith('--') ? a0.slice(2) : a0.slice(PFX.length);
-    return slash(PFX + bare + ' ' + args.slice(1).join(' '), qOnce);
+    // schedule y resume reciben argumentos entre comillas: los que tengan espacios se vuelven a entrecomillar
+    const quoted = bare === 'schedule' || bare === 'resume';
+    const rest = args.slice(1).map(a => quoted && /\s/.test(a) ? '"' + a.replace(/"/g, '\\"') + '"' : a).join(' ');
+    return slash(PFX + bare + ' ' + rest, qOnce);
   }
   let text = args.join(' ').trim();
   const piped = !process.stdin.isTTY;

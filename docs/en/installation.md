@@ -9,7 +9,7 @@
 ## From the release archive
 
 ```sh
-tar -xzf rit-runit-1.0.0-beta.5.tar.gz && cd runit
+tar -xzf rit-runit-<version>.tar.gz && cd rit-runit
 ./install.sh
 ```
 

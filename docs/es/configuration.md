@@ -30,6 +30,7 @@ Cambia un ajuste desde la shell, o desde tu terminal con `rit --set <nombre> <va
 | `splashSecs` | `5` | Segundos que dura la pantalla de carga. |
 | `banner` | `true` | Muestra el recuadro de bienvenida en la shell. |
 | `hints` | `true` | Muestra el recuadro de sugerencias mientras escribes `/`. |
+| `markdown` | `true` | Muestra el Markdown de las respuestas renderizado: tablas, listas, citas y bloques de código con marco. `false` muestra texto plano. |
 | `prefix` | `/` | Símbolo que inicia los comandos internos. |
 | `timeoutSecs` | `60` | Segundos sin respuesta antes de que una petición falle. |
 | `retries` | `2` | Reintentos ante errores temporales (red, tiempo de espera, 429, 5xx). |

@@ -15,7 +15,7 @@ The shell has a menu: type `/` and pick a command with the arrow keys. `rit /` a
 | `/copy` | `<texto>` | copy text to the clipboard |
 | `/ctx` | `[full | question]` | see everything sent to the AI and how many tokens it takes |
 | `/docs` | `[query]` | documentation sources · /docs <query> tests what would be retrieved |
-| `/doctor` |  | installation diagnosis: Node, PATH, API, autocompletion, fastfetch, starship |
+| `/doctor` | `[--dry-run]` | installation diagnosis with repairs · --dry-run only lists them |
 | `/exit` |  | exit |
 | `/explica` | `<command>` | explains a command without running it |
 | `/fetch` |  | system summary · /fetch runit\|fastfetch\|custom changes the source |
@@ -41,7 +41,9 @@ The shell has a menu: type `/` and pick a command with the arrow keys. `rit /` a
 | `/readonly` | `[on|off]` | read-only mode: no rm, dd, mkfs… (on \| off) |
 | `/rec` |  | recorded terminal: Runit can read what happened in it |
 | `/redo` | `[no.]` | redo what you just undid |
+| `/resume` | `<file> [focus]` | summarize a large file in chunks · /resume <file> [focus] |
 | `/sandbox` | `[auto|strict|off|test]` | real isolation with bubblewrap in read-only mode (auto \| strict \| off \| test) |
+| `/schedule` | `add "<when>" "<task>" | list | run <id> | log <id> | rm <id>` | scheduled tasks with systemd (read-only, unattended) |
 | `/set` | `[setting value]` | change settings (/help set) |
 | `/setup` |  | setup assistant: key, model, theme, prompt and summary |
 | `/shell` | `[on|off]` | terminal mode on/off |

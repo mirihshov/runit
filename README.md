@@ -6,7 +6,7 @@
 <p align="center">Ask questions, run commands and investigate, always with your permission.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.0.0--beta.3-10baba" alt="Version 1.0.0-beta.3">
+  <img src="https://img.shields.io/badge/version-1.0.0--beta.10-10baba" alt="Version 1.0.0-beta.10">
   <img src="https://img.shields.io/badge/license-GPL--3.0-10baba" alt="License GPL-3.0">
   <img src="https://img.shields.io/badge/node-%3E%3D18-10baba" alt="Node 18 or later">
   <img src="https://img.shields.io/badge/dependencies-0-10baba" alt="No dependencies">
@@ -56,7 +56,7 @@ Package: [rit-runit on npm](https://www.npmjs.com/package/rit-runit)
 Download and extract the source archive:
 
 ```sh
-tar -xzf rit-runit-1.0.0-beta.6.tar.gz && cd runit
+tar -xzf rit-runit-<version>.tar.gz && cd rit-runit
 ./install.sh
 ```
 
@@ -92,6 +92,10 @@ Inside the shell, `/` opens the command menu, `Tab` completes, and anything that
 - **Summary on start.** Shows Runit's own system summary, your `fastfetch`, or any command you choose.
 - **Languages.** Spanish, English and Esperanto. Change it with `/lang`.
 - **Plugins.** Drop a `.js` file into `plugins/` or `~/.rit/plugins/` to add commands.
+- **Large files.** `/resume <file> [focus]` summarizes files too big for one request, in chunks, with a local cache.
+- **Scheduled tasks.** `/schedule add "0 9 * * 1-5" "task"` runs read-only tasks through systemd user timers (Linux).
+- **Doctor with repairs.** `rit --doctor` checks the installation and offers to fix what is safe, after your confirmation. `--dry-run` only lists the fixes.
+- **Markdown.** Answers render tables, lists, quotes and framed code blocks in the terminal. Turn it off with `/set markdown off`.
 
 ## Modes
 
@@ -174,6 +178,3 @@ See [CHANGELOG.md](CHANGELOG.md) for the release notes.
 ## License
 
 Runit is free software, distributed under the [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
-
-
-Runit supports the Palestinian people 🇵🇸

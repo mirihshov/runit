@@ -6,7 +6,7 @@
 <p align="center">Haz preguntas, ejecuta comandos e investiga, siempre con tu permiso.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/versión-1.0.0--beta.3-10baba" alt="Versión 1.0.0-beta.3">
+  <img src="https://img.shields.io/badge/versión-1.0.0--beta.10-10baba" alt="Versión 1.0.0-beta.10">
   <img src="https://img.shields.io/badge/licencia-GPL--3.0-10baba" alt="Licencia GPL-3.0">
   <img src="https://img.shields.io/badge/node-%3E%3D18-10baba" alt="Node 18 o superior">
   <img src="https://img.shields.io/badge/dependencias-0-10baba" alt="Sin dependencias">
@@ -56,7 +56,7 @@ Paquete: [rit-runit en npm](https://www.npmjs.com/package/rit-runit)
 Descarga y extrae el código fuente:
 
 ```sh
-tar -xzf rit-runit-1.0.0-beta.6.tar.gz && cd runit
+tar -xzf rit-runit-<versión>.tar.gz && cd rit-runit
 ./install.sh
 ```
 
@@ -92,6 +92,10 @@ Dentro de la shell, `/` abre el menú de comandos, `Tab` completa, y todo lo que
 - **Resumen al abrir.** Muestra el resumen del sistema de Runit, tu `fastfetch`, o el comando que elijas.
 - **Idiomas.** Español, inglés y esperanto. Se cambian con `/lang`.
 - **Plugins.** Coloca un archivo `.js` en `plugins/` o en `~/.rit/plugins/` para añadir comandos.
+- **Archivos grandes.** `/resume <archivo> [enfoque]` resume archivos que no caben en una petición, por trozos, con caché local.
+- **Tareas programadas.** `/schedule add "0 9 * * 1-5" "tarea"` ejecuta tareas de solo lectura con timers de systemd de usuario (Linux).
+- **Doctor con reparaciones.** `rit --doctor` revisa la instalación y ofrece arreglar lo que es seguro, con tu confirmación. `--dry-run` solo lista las reparaciones.
+- **Markdown.** Las respuestas se muestran con tablas, listas, citas y bloques de código con marco. Se desactiva con `/set markdown off`.
 
 ## Modos
 
@@ -174,6 +178,3 @@ Consulta [CHANGELOG.md](CHANGELOG.md) para las notas de la versión.
 ## Licencia
 
 Runit es software libre, distribuido bajo la [GNU General Public License v3.0](LICENSE) (GPL-3.0-only).
-
-
-Runit apoya al pueblo palestino 🇵🇸

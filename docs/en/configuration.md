@@ -30,6 +30,7 @@ Change a setting from the shell, or from your terminal with `rit --set <name> <v
 | `splashSecs` | `5` | Seconds the loading screen takes. |
 | `banner` | `true` | Show the welcome box in the shell. |
 | `hints` | `true` | Show the live suggestion box while you type `/`. |
+| `markdown` | `true` | Render Markdown in answers: tables, lists, quotes and framed code blocks. `false` shows plain text. |
 | `prefix` | `/` | The symbol that starts internal commands. |
 | `timeoutSecs` | `60` | Seconds without a response before a request fails. |
 | `retries` | `2` | Retries on temporary errors (network, timeout, 429, 5xx). |

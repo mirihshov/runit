@@ -38,7 +38,7 @@ Run `npm test`. The test `i18n.test.js` fails if a `__t('…')` string has no tr
 
 ## Documentation
 
-When a command or setting changes, update the matching page in `docs/en/` and `docs/es/`. The command table in `commands.md` is generated from the code; regenerate it after adding commands.
+When a command or setting changes, update the matching page in `docs/en/` and `docs/es/`. The command table in `commands.md` is maintained by hand: add a row for each new command and keep the table in alphabetical order.
 
 ## Pull requests
 
