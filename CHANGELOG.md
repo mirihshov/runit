@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0-beta.14
+
+- Restores the closing note in `README.md` and `README.es.md` that was lost in the previous releases.
+
 ## 1.0.0-beta.13
 
 - Fix: deleting the folder you were working in made every command fail with "no such file or directory, uv_cwd". Runit now works from your home folder when the current folder no longer exists, and shows a one-line notice at startup.
