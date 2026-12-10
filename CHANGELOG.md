@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.0-beta.15
 
 - New: the setup asks for your operating system (Arch, Debian, Ubuntu, Void, Windows via WSL, macOS) and whether you want a Nerd Font icon for the prompt. The setup has 8 steps now.
 - New: `/guia` (or `rit --guia`) shows the installation guide for your system from `docs/es/os/`. `/guia list` lists them; `/guia arch` shows another one.
