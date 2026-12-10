@@ -45,7 +45,8 @@ La shell tiene un menú: escribe `/` y elige un comando con las flechas. `rit /`
 | `/sandbox` | `[auto|strict|off|test]` | aislamiento real con bubblewrap en solo lectura (auto \| strict \| off \| test) |
 | `/schedule` | `add "<cuándo>" "<tarea>" | list | run <id> | log <id> | rm <id>` | tareas programadas con systemd (solo lectura, desatendidas) |
 | `/set` | `[ajuste valor]` | cambiar ajustes (/help set) |
-| `/setup` |  | asistente de configuración: clave, modelo, tema, prompt y resumen |
+| `/setup` |  | asistente de configuración: idioma, sistema, clave, modelo, tema, prompt, Nerd Font y resumen |
+| `/guia` |  | guía de instalación de tu sistema · /guia list · /guia arch |
 | `/shell` | `[on|off]` | modo terminal on/off |
 | `/splash` |  | repetir la pantalla de carga |
 | `/term` | `[on|off|auto]` | leer la terminal: ver lo que se enviaría · on\|off\|auto |

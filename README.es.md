@@ -71,7 +71,7 @@ npm install -g .
 ## Inicio rápido
 
 ```sh
-rit --setup                      # idioma, clave de la API, modelo, tema, prompt y resumen
+rit --setup                      # idioma, sistema, clave de la API, modelo, tema, prompt, Nerd Font y resumen
 rit "lista los archivos más grandes"
 rit /                            # navega los comandos con las flechas
 rit --shell                      # abre la shell de Runit

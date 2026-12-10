@@ -71,7 +71,7 @@ npm install -g .
 ## Quick start
 
 ```sh
-rit --setup                      # language, API key, model, theme, prompt, summary
+rit --setup                      # language, system, API key, model, theme, prompt, Nerd Font, summary
 rit "list the largest files here"
 rit /                            # browse commands with arrow keys
 rit --shell                      # open the Runit shell

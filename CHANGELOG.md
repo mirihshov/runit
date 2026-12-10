@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- New: the setup asks for your operating system (Arch, Debian, Ubuntu, Void, Windows via WSL, macOS) and whether you want a Nerd Font icon for the prompt. The setup has 8 steps now.
+- New: `/guia` (or `rit --guia`) shows the installation guide for your system from `docs/es/os/`. `/guia list` lists them; `/guia arch` shows another one.
+- Fix: the answer no longer leaves an empty line before its footer.
+- New: in zsh, `install.sh` adds `alias rit='noglob rit'` to `~/.zshrc`, so questions like `rit ¿qué ocupa esta carpeta?` work without quotes. Existing installs: add that line by hand, then open a new terminal.
+- Docs: installation guides per system are split into `docs/es/os/*.md`, and the `/setup` entries in the command tables are updated.
+
 ## 1.0.0-beta.14
 
 - Restores the closing note in `README.md` and `README.es.md` that was lost in the previous releases.

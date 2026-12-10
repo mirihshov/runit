@@ -45,7 +45,8 @@ The shell has a menu: type `/` and pick a command with the arrow keys. `rit /` a
 | `/sandbox` | `[auto|strict|off|test]` | real isolation with bubblewrap in read-only mode (auto \| strict \| off \| test) |
 | `/schedule` | `add "<when>" "<task>" | list | run <id> | log <id> | rm <id>` | scheduled tasks with systemd (read-only, unattended) |
 | `/set` | `[setting value]` | change settings (/help set) |
-| `/setup` |  | setup assistant: key, model, theme, prompt and summary |
+| `/setup` |  | setup assistant: language, system, key, model, theme, prompt, Nerd Font and summary |
+| `/guia` |  | installation guide for your system · /guia list · /guia arch |
 | `/shell` | `[on|off]` | terminal mode on/off |
 | `/splash` |  | repeat the loading screen |
 | `/term` | `[on|off|auto]` | read the terminal: see what would be sent · on\|off\|auto |

@@ -37,7 +37,7 @@
     "darwin"
   ],
   "scripts": {
-    "test": "node --test test/verify.test.js test/fence.test.js test/api.test.js test/shellcomp.test.js test/names.test.js test/picker.test.js test/home.test.js test/prompt.test.js test/fetch.test.js test/catalog.test.js test/doctor.test.js test/actions.test.js test/accent.test.js test/complete.test.js test/chat.test.js test/update.test.js test/i18n.test.js test/know.test.js test/resume.test.js test/schedule.test.js test/markdown.test.js test/extract.test.js test/cwd.test.js",
+    "test": "node --test test/verify.test.js test/fence.test.js test/api.test.js test/shellcomp.test.js test/names.test.js test/picker.test.js test/home.test.js test/prompt.test.js test/fetch.test.js test/catalog.test.js test/doctor.test.js test/actions.test.js test/accent.test.js test/complete.test.js test/chat.test.js test/update.test.js test/i18n.test.js test/know.test.js test/resume.test.js test/schedule.test.js test/markdown.test.js test/extract.test.js test/cwd.test.js test/osguide.test.js",
     "pack:check": "npm pack --dry-run"
   },
   "repository": {

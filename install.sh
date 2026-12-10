@@ -117,6 +117,16 @@ zshrc="$HOME/.zshrc"
 if grep -qs '^fpath=(~/.zfunc' "$zshrc" 2>/dev/null; then
   grep -v -e '^fpath=(~/.zfunc' -e '^# Autocompletado de rit$' "$zshrc" > "$zshrc.rit.tmp" && mv "$zshrc.rit.tmp" "$zshrc"
 fi
+# zsh expande ? y * antes de ejecutar rit: sin esto, «rit ¿qué ocupa esta carpeta?» falla con «no matches found».
+# noglob desactiva la expansión solo para rit; así las preguntas no necesitan comillas.
+if [ "$(basename "${SHELL:-}")" = zsh ] || [ -f "$zshrc" ]; then
+  if ! grep -qs "alias rit='noglob rit'" "$zshrc" 2>/dev/null; then
+    printf "\n# Runit: preguntas sin comillas en zsh\nalias rit='noglob rit'\n" >> "$zshrc"
+    zsh_alias="añadido"
+  else
+    zsh_alias="activo"
+  fi
+fi
 
 # 5) Resumen corto: logo, marco con lo que importa, y el siguiente paso.
 logo
@@ -129,6 +139,7 @@ case ":$PATH:" in
   *) warn "añade $shortbin al PATH" ;;
 esac
 ok "autocompletado bash: $comp_bash"
+if [ -n "${zsh_alias:-}" ]; then ok "alias zsh (preguntas sin comillas): $zsh_alias"; fi
 if [ -n "$removed" ]; then ok "retirados:$removed"; fi
 blank
 frame_bottom
